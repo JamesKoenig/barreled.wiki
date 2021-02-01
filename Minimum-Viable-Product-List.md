@@ -1,4 +1,3 @@
-# MVP (minimum viable product) List:
 ## Phase 1, getting off the ground (3 days):
  - Hiroku hosting
  - Sessions page which uses random uploaded image in the background
