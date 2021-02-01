@@ -1,2 +1,3 @@
-Welcome to the barrlit wiki!
+# Welcome to the barrlit wiki!
+## project goal links:
 [[Minimum Viable Product List]]
