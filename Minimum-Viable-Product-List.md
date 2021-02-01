@@ -32,8 +32,8 @@
 # Bonus (Stretch) goals!
  - safe-for-work flags/post flag attributes/account attributes
  - Ensure new sessions/login page has a sfw image
- - multiple user blogs
- - blogs with multiple user-admins of that blog (community fanblogs)
  - admin forms, ban messages, post black-holing (either by user themselves or
     by admin(s))
+ - multiple user blogs
+ - blogs with multiple user-admins of that blog (community fanblogs)
  - new post form v2, make it cool in ways!
