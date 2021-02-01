@@ -1,6 +1,6 @@
 ## Phase 1, getting off the ground (3 days):
  - Hiroku hosting
- - Sessions page which uses random uploaded image in the background
+ - Sessions/login page which uses random uploaded image in the background
  - User authentication
  - a user
 ## Phase 2, initial user generated content (3 days):
