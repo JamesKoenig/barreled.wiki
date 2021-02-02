@@ -22,7 +22,7 @@
 | `updated_at` | datetime  | not null                       |                                                                                                                                                                                                                                                                                                                                                                                                                                                     + `author_id` references `users`                                                                                                                                                                                                                             + index on `author_id`
 ## `follows`
 | column name   | data type | details                        |
-|:--------------|:----------|:-------------------------------|
+|:--------------|:---------:|:-------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `followed_id` | integer   | not null, indexed, foreign key |
 | `follower_id` | integer   | not null, indexed, foreign key |
