@@ -44,7 +44,7 @@
 + index on `[:post_id, :user_id], unique: true`
 ## (Bonus) `Reblogs`
 | column name    | data type | details                        |
-|:--------------:|:---------:|:------------------------------:|
+|:---------------|:---------:|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `post_id`      | integer   | not null, indexed, foreign key |
 | `reblogger_id` | integer   | not null, indexed, foreign key |
