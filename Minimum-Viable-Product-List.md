@@ -1,5 +1,7 @@
 # MVP List
 
+The overall goal of the app is to have a social media experience based roughly on the tumblr homepage
+
 ### 1. Hosting on Heroku (2021-02-09)
  
 ### 2. Posts (2021-02-09, 2 days)
