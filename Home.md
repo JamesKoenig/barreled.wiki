@@ -1,4 +1,6 @@
 # Welcome to the barrlit wiki!
+## Live!
+(coming soon)
 ## project goal links:
-### [[Minimum Viable Product List]]
-### [[Schema]]
++ [[Minimum Viable Product List]]
++ [[Schema]]
