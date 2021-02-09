@@ -2,8 +2,8 @@
 
 ## HTML
  Verb   | URI Pattern | Description
-:------:|:------------|--------------------
- GET    | /           | static landing page
+:------:|:------------|------------------------------------
+ GET    | /           | static provider of js functionality
 
 ## API Endpoints
  Verb   | URI Pattern | Description
