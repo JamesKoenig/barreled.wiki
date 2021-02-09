@@ -3,7 +3,7 @@
 :----------------------|----------------------------
  `/` (when signed out) | signup/sign in (`Splash`)
  `/` (when signed in)  | user's feed
- + feed uses `FeedIndex`
+ + feed uses `FeedIndex` to map the feed items into a scrolling date ordered stream
     + `FeedIndexItem` is either a post or a notif (e.g. of a like)
         + `PostIndexItem` is the render for a post object
         + `LikeIndexItem` will be the container for a like notification
