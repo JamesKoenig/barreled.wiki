@@ -11,12 +11,14 @@
  POST   | /api/users  | creates a new user
 
 ### ``posts``
- Verb   | URI Pattern    | Description
-:------:|:---------------|------------------------
- POST   | /api/posts     | uploads a post
- PATCH  | /api/posts/:id | updates a post
- GET    | /api/posts/:id | gets a specific post
- DELETE | /api/posts/:id | deletes a specific post
+ Verb   | URI Pattern       | Description
+:------:|:------------------|------------------------
+ POST   | /api/posts        | uploads a post
+ PATCH  | /api/posts/:id    | updates a post
+ UPDATE | *(same as above)* | *(same as above)*
+ GET    | /api/posts/:id    | gets a specific post
+ DELETE | /api/posts/:id    | deletes a specific post
+
 
 ### ``likes``
  Verb   | URI Pattern         | Description
