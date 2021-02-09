@@ -1,6 +1,8 @@
 # MVP List
 
-The overall goal of the app is to have a social media experience based roughly on the tumblr homepage
+The overall goal of the app is to have a social media experience where a user has a chronologically-ordered home-feed of posts by other users they follow, as well as notifications of interactions users have with their posts, and the ability to interact with other users' posts (liking, potentially "reblogging", which is to say sharing), or to view post details or details of all interactions with that post.  
+
+I.E. a basic version of the tumblr homepage, as well as viewing individual posts.
 
 ### 1. Hosting on Heroku (2021-02-09)
 
