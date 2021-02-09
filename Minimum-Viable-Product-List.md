@@ -1,6 +1,6 @@
 # MVP List
 
-The overall goal of the app is to have a social media experience where a user has a chronologically-ordered home-feed of posts by other users they follow, as well as notifications of interactions users have with their posts, and the ability to interact with other users' posts (liking, potentially "reblogging", which is to say sharing), or to view post details or details of all interactions with that post.  
+The overall goal of the app is to have a social media experience where a user has a chronologically-ordered home-feed of: interactable posts by other users they follow, as well as notifications of interactions users have with their posts. Interactable meaning a user can like, potentially "reblog" (which is to say share onto their follower's feeds), as well as the ability to view further details on that post's specific show page, which includes a chronologically-ordered list of all interactions had by anyone with that post.
 
 I.E. a basic version of the tumblr homepage, as well as viewing individual posts.
 
@@ -37,5 +37,3 @@ I.E. a basic version of the tumblr homepage, as well as viewing individual posts
  + reblogs are seen in interaction/like feed for that post & add to the count
  + reblogs show up in a user's feed 
  + a reblog notification shows up in users feed
-
- 
