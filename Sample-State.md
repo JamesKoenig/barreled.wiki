@@ -1,5 +1,5 @@
 # Top-level state example
-```javascript
+```js
 {
   entities: {
     posts: {
@@ -7,13 +7,13 @@
         id: 1,
         body: "hello world, this is a barrel!",
         authorId: 1,
-        date: 1612832752
+        unixEpoch: 1612832752
       },
       2: {
         id: 2,
         body: "incomprehensible gerbil",
         authorId: 2,
-        date: 1612832782
+        unixEpoch: 1612832782
       },
     },
     users: {
@@ -38,19 +38,19 @@
         id: 1,
         likerId: 1,
         postId: 1,
-        date: 1612832792
+        unixEpoch: 1612832792
       },
       2: {
         id: 2,
         likerId: 2,
         postId: 1,
-        date: 1612832852
+        unixEpoch: 1612832852
       },
       3: {
         id: 3,
         likerId: 1,
         postId:  2,
-        date: 1612832872
+        unixEpoch: 1612832872
       }
     },
     reblogs: {
@@ -58,7 +58,7 @@
         id: 1,
         postId: 2,
         rebloggerId: 1,
-        date: 1612832873
+        unixEpoch: 1612832873
       }
     }
   },
@@ -74,20 +74,20 @@
 
 ##entity sub-state example 
 _(same as above, but for quick(er) reference for me)_
-```javascript
+```js
 {
   posts: {
     1: {
       id: 1,
       body: "hello world, this is a barrel!",
       authorId: 1,
-      date: 1612832752
+      unixEpoch: 1612832752
     },
     2: {
       id: 2,
       body: "incomprehensible gerbil",
       authorId: 2,
-      date: 1612832782
+      unixEpoch: 1612832782
     },
   },
   users: {
@@ -112,19 +112,19 @@ _(same as above, but for quick(er) reference for me)_
       id: 1,
       likerId: 1,
       postId: 1,
-      date: 1612832792
+      unixEpoch: 1612832792
     },
     2: {
       id: 2,
       likerId: 2,
       postId: 1,
-      date: 1612832852
+      unixEpoch: 1612832852
     },
     3: {
       id: 3,
       likerId: 1,
       postId:  2,
-      date: 1612832872
+      unixEpoch: 1612832872
     }
   },
   reblogs: {
@@ -132,7 +132,7 @@ _(same as above, but for quick(er) reference for me)_
       id: 1,
       postId: 2,
       rebloggerId: 1,
-      date: 1612832873
+      unixEpoch: 1612832873
     }
   }
 }
