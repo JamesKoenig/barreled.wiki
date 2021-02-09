@@ -11,22 +11,24 @@
  POST   | /api/users  | creates a new user
 
 ### ``posts``
- Verb   | URI Pattern                        | Description
-:------:|:-----------------------------------|------------------------------------
- GET    | /api/posts                         | gets posts from a session's follows
- POST   | /api/posts                         | uploads a post
- GET    | /api/users/:user_id/posts          | gets a user's posts
- GET    | /api/users/:user_id/posts/:post_id | gets a specific post
- DELETE | /api/users/:user_id/posts/:post_id | deletes a specific post
+ Verb   | URI Pattern    | Description
+:------:|:---------------|------------------------
+ POST   | /api/posts     | uploads a post
+ PATCH  | /api/posts/:id | updates a post
+ GET    | /api/posts/:id | gets a specific post
+ DELETE | /api/posts/:id | deletes a specific post
 
 ### ``likes``
- Verb   | URI Pattern                             | Description
-:------:|:----------------------------------------|---------------
- POST   | /api/users/:user_id/posts/:post_id/like | likes a post
- DELETE | /api/users/:user_id/posts/:post_id/like | unlikes a post
+ Verb   | URI Pattern         | Description
+:------:|:--------------------|---------------
+ POST   | /api/posts/:id/like | likes a post
+ DELETE | /api/posts/:id/like | unlikes a post
+
+***
+## Bonus feature
 
 ### ``reblogs``
- Verb   | URI Pattern                               | Description
-:------:|:------------------------------------------|--------------
- POST   | /api/users/:user_id/posts/:post_id/reblog | reblogs a post (creates a pseudo-post on a user's posts)
+ Verb   | URI Pattern           | Description
+:------:|:----------------------|---------------
+ POST   | /api/posts/:id/reblog | reblogs a post
 
