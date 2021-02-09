@@ -22,9 +22,15 @@
  `/post/new`          | create new post form | `PostForm`
  `/post/:postId/edit` | edit post form       | `EditPostForm`
  + `EditPostForm` is a wrapped version of `PostForm` with the relevant information added
+ + `PostShow` will render an `PostInteractions` list
+   + `PostInteracitons` will render `LikeIndexItem`s of likes of the current post
 
 
 ***
 ## Bonus goals
 ### reblog-related
-
+ + `ReblogIndexItem` created and added to: `FeedIndexItem`
+    + this can likely be a wrapped version of `PostIndexItem` since it displays the same information + that it's a reblog
+ + `ReblogNotificationItem` created and added to:
+    + `PostShow` (where the reblog is of the post)
+    + `FeedIndexItem` (a little notification for the reblog author)
