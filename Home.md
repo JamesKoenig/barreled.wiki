@@ -1,6 +1,6 @@
 # Welcome to the barrlit wiki!
-## Live!
-(coming soon)
+## Live site
+[Live (WIP)](https://barreled.herokuapp.com/#/)
 ## project goal links:
 + [[Minimum Viable Product List]]
 + [[Schema]]
