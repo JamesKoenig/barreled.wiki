@@ -6,11 +6,13 @@
  GET    | /           | static landing page
 
 ## API Endpoints
- Verb   | URI Pattern | Description
-:------:|:------------|--------------------
- POST   | /api/users  | creates a new user
+### `Users`
+ Verb   | URI Pattern    | Description
+:------:|:---------------|--------------------
+ POST   | /api/users     | creates a new user
+ DELETE | /api/users/:id | deletes a user
 
-### ``posts``
+### `posts`
  Verb   | URI Pattern       | Description
 :------:|:------------------|------------------------
  POST   | /api/posts        | uploads a post
@@ -20,7 +22,7 @@
  DELETE | /api/posts/:id    | deletes a specific post
 
 
-### ``likes``
+### `likes`
  Verb   | URI Pattern         | Description
 :------:|:--------------------|---------------
  POST   | /api/posts/:id/like | likes a post
@@ -29,7 +31,7 @@
 ***
 ## Bonus feature
 
-### ``reblogs``
+### `reblogs`
  Verb   | URI Pattern           | Description
 :------:|:----------------------|---------------
  POST   | /api/posts/:id/reblog | reblogs a post
